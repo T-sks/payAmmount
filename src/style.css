@@ -1,0 +1,10 @@
+body, html {
+  padding: 0;margin: 0;
+}
+* {
+  padding: 0; margin: 0;list-style: none;
+}
+input::-webkit-input-placeholder{
+  color: #ccc;font-size: 14px;
+}
+
